@@ -2,17 +2,6 @@
 
 ¡Bienvenidos al Sistema Multi-Tenant de Gestión de Vacantes y Postulaciones! Este proyecto tiene como objetivo proporcionar una plataforma moderna y escalable para la gestión de ofertas de trabajo y registro de candidatos, mediante la implementación de una arquitectura multi-tenant centralizada.
 
-
-## Tabla de Contenidos
-
-* [Descripción General](https://github.com/StarTalent/startalent-doc/wiki/_new#descripci%C3%B3n-general)
-* [Alcance del Proyecto MVP](https://github.com/StarTalent/startalent-doc/wiki/_new#alcance-del-proyecto-mvp)
-* [Tecnologías Utilizadas](https://github.com/StarTalent/startalent-doc/wiki/_new#tecnolog%C3%ADas-utilizadas)
-* [Estructura del Proyecto](https://github.com/StarTalent/startalent-doc/wiki/_new#estructura-del-proyecto)
-* [Modelo de Datos](https://github.com/StarTalent/startalent-doc/wiki/_new#modelo-de-datos)
-* [Fases del Desarrollo](https://github.com/StarTalent/startalent-doc/wiki/_new#fases-del-desarrollo)
-* [Contribución](https://github.com/StarTalent/startalent-doc/wiki/_new#contribuci%C3%B3n)
-
 ### Enlace al Proyecto de GitHub
 
 Puedes seguir el progreso del proyecto en nuestro tablero Kanban en GitHub:
